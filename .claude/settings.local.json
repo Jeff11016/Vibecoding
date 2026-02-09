@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\USER\\\\OneDrive\\\\桌面\\\\碩士\\\\2.組會\\\\20260209\\\\Vibecoding\")",
+      "Bash(dir:*)",
+      "WebSearch",
+      "Bash(npx create-next-app@14:*)",
+      "Bash(xcopy:*)",
+      "Bash(powershell -Command \"Copy-Item -Path ''quiz-app\\\\*'' -Destination ''.'' -Recurse -Force\")",
+      "Bash(powershell -Command \"Copy-Item -Path ''quiz-app\\\\.eslintrc.json'' -Destination ''.'' -Force; Copy-Item -Path ''quiz-app\\\\.gitignore'' -Destination ''.'' -Force\")",
+      "Bash(powershell -Command:*)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init:*)",
+      "Bash(npm cache clean:*)",
+      "Bash(npx shadcn:*)",
+      "Bash(npx next build)",
+      "Bash(npm ls:*)",
+      "Bash(node -e:*)",
+      "Bash(npx next dev -p 3000)"
+    ]
+  }
+}
